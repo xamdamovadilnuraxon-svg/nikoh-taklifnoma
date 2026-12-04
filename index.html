@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="theme-color" content="#650e24">
+  <title>Davronbek &amp; Saidaxon — Nikoh taklifnomasi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Great+Vibes&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <audio id="bgMusic" loop preload="auto" src="music.mp3"></audio>
+
+  <div class="opening-screen" id="openingScreen">
+    <div class="beads beads-left" aria-hidden="true"></div>
+    <div class="beads beads-right" aria-hidden="true"></div>
+    <main class="envelope-wrap">
+      <p class="opening-kicker">Sizni aziz mehmon sifatida kutamiz</p>
+      <div class="envelope" id="envelope">
+        <div class="envelope-flap"></div>
+        <div class="envelope-letter">
+          <div class="monogram">D &amp; S</div>
+        </div>
+      </div>
+      <h1>Taklifnoma</h1>
+      <p class="couple">Davronbek <span>&amp;</span> Saidaxon</p>
+      <button class="open-button" id="openButton" type="button">
+        <span>Taklifnomani ochish</span>
+      </button>
+    </main>
+  </div>
+
+  <button class="music-toggle" id="musicToggle" type="button" aria-label="Musiqani yoqish" title="Musiqa">
+    <span class="music-icon">♫</span>
+  </button>
+
+  <main class="invitation" id="invitation">
+    <section class="hero section reveal">
+      <div class="corner-flower flower-tl"></div>
+      <div class="corner-flower flower-br"></div>
+      <p class="eyebrow">Nikoh tantanasi</p>
+      <h2>Davronbek <span>&amp;</span><br>Saidaxon</h2>
+      <div class="ornament"><i></i><b>◆</b><i></i></div>
+    </section>
+
+    <section class="love-letter section reveal">
+      <div class="paper-card">
+        <div class="quote-mark">“</div>
+        <p>Hayotimizning eng go‘zal sahifasini birgalikda boshlayotgan kunimizda<br>
+        <strong>Sizni aziz mehmonimiz sifatida ko‘rishdan mamnun bo‘lamiz.</strong></p>
+      </div>
+    </section>
+
+    <section class="details section reveal">
+      <p class="eyebrow">Tantanamiz sanasi</p>
+      <div class="date-row">
+        <div><span>2026</span><small>yil</small></div>
+        <strong>6</strong>
+        <div><span>14:00</span><small>dekabr</small></div>
+      </div>
+      <h3>YAKSHANBA</h3>
+
+      <div class="divider"><span>❧</span></div>
+
+      <div class="venue">
+        <p class="venue-label">Tantana manzili</p>
+        <h4>Uchko‘prik tumani</h4>
+        <p>Oqqo‘rg‘on tantanalar saroyi</p>
+        <a class="map-button" href="https://maps.app.goo.gl/eHJhaTrF3Coz8zJr8" target="_blank" rel="noopener">
+          <span>⌖</span> Xaritada ko‘rish
+        </a>
+      </div>
+    </section>
+
+    <section class="schedule section reveal">
+      <p class="eyebrow">To‘y dasturi</p>
+      <h3>Bayram reja jadvali</h3>
+      <div class="timeline">
+        <article>
+          <time>14:00</time>
+          <div class="timeline-dot"></div>
+          <div class="timeline-copy">
+            <h4>Nikoh marosimi</h4>
+            <p>Sharafingizni kutamiz</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="countdown-section section reveal">
+      <p class="eyebrow">Tantanalargacha</p>
+      <h3>Qolgan vaqt</h3>
+      <div class="countdown" aria-label="Tayyorgarlik sanagichi">
+        <div><strong id="days">0</strong><span>kun</span></div>
+        <div><strong id="hours">0</strong><span>soat</span></div>
+        <div><strong id="minutes">0</strong><span>daqiqa</span></div>
+        <div><strong id="seconds">0</strong><span>soniya</span></div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="ornament"><i></i><b>◆</b><i></i></div>
+      <p>Sizni kutib qolamiz</p>
+      <strong>Davronbek &amp; Saidaxon</strong>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
